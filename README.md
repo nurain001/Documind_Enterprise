@@ -71,7 +71,7 @@ The system works end-to-end, combining AI retrieval and generative capabilities 
 Follow these exact steps to run your project locally.
 ```bash or terminal
 # 1. Clone the repository
-git clone https://github.com/jaymistry0201/documind_rag.git
+git clone https://github.com/nurain001/Documind_Enterprise.git
 cd DocuMind-AI-Powered-PDF-Query-Assistant
 # 2. Create and activate virtual environment for backend seperately and install dependencies
 python -m venv .venv-backend
